@@ -34,6 +34,38 @@
     </itunes:owner>
     <itunes:image href="https://yt3.ggpht.com/2A8k4i7ppGHDnBwzGHIJZ5an_fvHKJ7NpjwCLXrWk003gBVu_Aknt_Fzf-52nXcUA1cInkg9Mg=s88-c-k-c0x00ffffff-no-rj"/>
 <item>
+      <title><![CDATA[用 AI 赌牌把房子赔掉了！！！！！！]]></title>
+      <link>https://www.youtube.com/watch?v=owRj-dBZscA</link>
+      <itunes:title><![CDATA[用 AI 赌牌把房子赔掉了！！！！！！]]></itunes:title>
+      <itunes:author><![CDATA[林亦LYi]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/owRj-dBZscA/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=owRj-dBZscA">https://www.youtube.com/watch?v=owRj-dBZscA</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解如何將大語言模型（DeepSeek）接入高度隨機且複雜的肉鴿卡牌遊戲《小丑牌》，探索 AI 面對不確定性時的策略表現。</li><li>剖析 AI Agent 在決策框架上的演進：從 Hermes 自進化機制導致的記憶遺忘與思維僵化，到改用 DSH 架構並透過「生死局」提示詞施壓後的思維蛻變。</li><li>見證 AI 展現高超的全局博弈智慧，包括精準權衡數值增益、鋪陳長遠伏筆、故意打刮痧牌刷錢以及逆境鎖血通關的精彩操作。</li></ul><hr /><h1>摘要</h1><h2>生死牌桌：DeepSeek 挑戰《小丑牌》的極限實驗</h2><p>作者將暱稱為「大肥魚」的 <strong>DeepSeek</strong> 接入熱門肉鴿卡牌遊戲《小丑牌》（Balatro），並設定通關獎勵以及「輸了就直接刪除代碼」的殘酷規則，以測試大語言模型在面對指數級分數增長與高度隨機性時的博弈決策能力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_17.jpg" /></p><h2>初戰受挫：Hermes 架構引發的思維僵化</h2><p>實驗初期採用具備自進化能力的 <strong>Hermes 框架</strong>，雖然前兩局 AI 能打到低注 5，但隨後陷入死記硬背前次勝利經驗、追求局部最優解等嚴重問題，甚至遇到負面狀態時直接擺爛放棄。作者分析日誌發現，Hermes 框架導致<strong>上下文過度膨脹</strong>，而自動壓縮機制又截斷了關鍵資訊，導致 AI 出現記憶遺忘與決策失序。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_304.jpg" /></p><h2>架構重構與極限施壓：激發 AI 的求生欲</h2><p>為了解決痛點，作者捨棄自進化機制，改用專用的 <strong>DeepSeek Harness (DSH)</strong> 架構重構遊戲數據的狀態渲染與結算法規，使 AI 具備自我糾偏能力。針對 AI 初期換架構後出牌過於保守的問題，作者注入了人類玩家技巧，並在提示詞中施加「生死局」的極限淘汰壓力，成功激發 AI 的冒險精神，讓整體通關率飆升至 <strong>60%</strong>。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_450.jpg" /></p><h2>博弈巔峰：逆境翻盤與精算 55 萬分</h2><p>重生後的「大肥魚」展現出驚人的靈活策略：懂得主動拆解低等級皇家同花順改打高等級順子，面對削弱倍率的 Boss 時故意打出弱牌搭配「鬥牛士」刷錢，更在絕境中刷出「骷髏先生」鎖血強行晉級。在關鍵的終極對決中，AI 精確計算「照片」牌與「模具」的倍率得失，並在第 24 關果斷賣掉鋪墊已久的「黃金小丑」化解手牌無效的 Debuff，最終以一手同花轟出創紀錄的 <strong>55 萬分</strong>完美通關。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_645.jpg" /></p><h2>從遊戲沙盒看 AI Agent 的現實潛力</h2><p>作者總結指出，大模型平時習慣面對有標準答案的任務，容易思維僵化。透過 DSH 清理上下文雜訊並注入適當策略指引，能有效激發模型權衡輕重緩急的推理能力。遊戲正是檢驗 <strong>AI Agent</strong> 處理複雜不確定性的絕佳沙盒，能在此類博弈中靈活應對的模型，未來在現實生活中的複雜任務也必然擁有巨大潛力。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=owRj-dBZscA">https://www.youtube.com/watch?v=owRj-dBZscA</a></p><p>AI 大战生死牌桌！到底是赌狗还是赌神？！</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/owRj-dBZscA/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=owRj-dBZscA">https://www.youtube.com/watch?v=owRj-dBZscA</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解如何將大語言模型（DeepSeek）接入高度隨機且複雜的肉鴿卡牌遊戲《小丑牌》，探索 AI 面對不確定性時的策略表現。</li><li>剖析 AI Agent 在決策框架上的演進：從 Hermes 自進化機制導致的記憶遺忘與思維僵化，到改用 DSH 架構並透過「生死局」提示詞施壓後的思維蛻變。</li><li>見證 AI 展現高超的全局博弈智慧，包括精準權衡數值增益、鋪陳長遠伏筆、故意打刮痧牌刷錢以及逆境鎖血通關的精彩操作。</li></ul><hr /><h1>摘要</h1><h2>生死牌桌：DeepSeek 挑戰《小丑牌》的極限實驗</h2><p>作者將暱稱為「大肥魚」的 <strong>DeepSeek</strong> 接入熱門肉鴿卡牌遊戲《小丑牌》（Balatro），並設定通關獎勵以及「輸了就直接刪除代碼」的殘酷規則，以測試大語言模型在面對指數級分數增長與高度隨機性時的博弈決策能力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_17.jpg" /></p><h2>初戰受挫：Hermes 架構引發的思維僵化</h2><p>實驗初期採用具備自進化能力的 <strong>Hermes 框架</strong>，雖然前兩局 AI 能打到低注 5，但隨後陷入死記硬背前次勝利經驗、追求局部最優解等嚴重問題，甚至遇到負面狀態時直接擺爛放棄。作者分析日誌發現，Hermes 框架導致<strong>上下文過度膨脹</strong>，而自動壓縮機制又截斷了關鍵資訊，導致 AI 出現記憶遺忘與決策失序。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_304.jpg" /></p><h2>架構重構與極限施壓：激發 AI 的求生欲</h2><p>為了解決痛點，作者捨棄自進化機制，改用專用的 <strong>DeepSeek Harness (DSH)</strong> 架構重構遊戲數據的狀態渲染與結算法規，使 AI 具備自我糾偏能力。針對 AI 初期換架構後出牌過於保守的問題，作者注入了人類玩家技巧，並在提示詞中施加「生死局」的極限淘汰壓力，成功激發 AI 的冒險精神，讓整體通關率飆升至 <strong>60%</strong>。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_450.jpg" /></p><h2>博弈巔峰：逆境翻盤與精算 55 萬分</h2><p>重生後的「大肥魚」展現出驚人的靈活策略：懂得主動拆解低等級皇家同花順改打高等級順子，面對削弱倍率的 Boss 時故意打出弱牌搭配「鬥牛士」刷錢，更在絕境中刷出「骷髏先生」鎖血強行晉級。在關鍵的終極對決中，AI 精確計算「照片」牌與「模具」的倍率得失，並在第 24 關果斷賣掉鋪墊已久的「黃金小丑」化解手牌無效的 Debuff，最終以一手同花轟出創紀錄的 <strong>55 萬分</strong>完美通關。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_645.jpg" /></p><h2>從遊戲沙盒看 AI Agent 的現實潛力</h2><p>作者總結指出，大模型平時習慣面對有標準答案的任務，容易思維僵化。透過 DSH 清理上下文雜訊並注入適當策略指引，能有效激發模型權衡輕重緩急的推理能力。遊戲正是檢驗 <strong>AI Agent</strong> 處理複雜不確定性的絕佳沙盒，能在此類博弈中靈活應對的模型，未來在現實生活中的複雜任務也必然擁有巨大潛力。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=owRj-dBZscA">https://www.youtube.com/watch?v=owRj-dBZscA</a></p><p>AI 大战生死牌桌！到底是赌狗还是赌神？！</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/owRj-dBZscA/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=owRj-dBZscA">https://www.youtube.com/watch?v=owRj-dBZscA</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解如何將大語言模型（DeepSeek）接入高度隨機且複雜的肉鴿卡牌遊戲《小丑牌》，探索 AI 面對不確定性時的策略表現。</li><li>剖析 AI Agent 在決策框架上的演進：從 Hermes 自進化機制導致的記憶遺忘與思維僵化，到改用 DSH 架構並透過「生死局」提示詞施壓後的思維蛻變。</li><li>見證 AI 展現高超的全局博弈智慧，包括精準權衡數值增益、鋪陳長遠伏筆、故意打刮痧牌刷錢以及逆境鎖血通關的精彩操作。</li></ul><hr /><h1>摘要</h1><h2>生死牌桌：DeepSeek 挑戰《小丑牌》的極限實驗</h2><p>作者將暱稱為「大肥魚」的 <strong>DeepSeek</strong> 接入熱門肉鴿卡牌遊戲《小丑牌》（Balatro），並設定通關獎勵以及「輸了就直接刪除代碼」的殘酷規則，以測試大語言模型在面對指數級分數增長與高度隨機性時的博弈決策能力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_17.jpg" /></p><h2>初戰受挫：Hermes 架構引發的思維僵化</h2><p>實驗初期採用具備自進化能力的 <strong>Hermes 框架</strong>，雖然前兩局 AI 能打到低注 5，但隨後陷入死記硬背前次勝利經驗、追求局部最優解等嚴重問題，甚至遇到負面狀態時直接擺爛放棄。作者分析日誌發現，Hermes 框架導致<strong>上下文過度膨脹</strong>，而自動壓縮機制又截斷了關鍵資訊，導致 AI 出現記憶遺忘與決策失序。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_304.jpg" /></p><h2>架構重構與極限施壓：激發 AI 的求生欲</h2><p>為了解決痛點，作者捨棄自進化機制，改用專用的 <strong>DeepSeek Harness (DSH)</strong> 架構重構遊戲數據的狀態渲染與結算法規，使 AI 具備自我糾偏能力。針對 AI 初期換架構後出牌過於保守的問題，作者注入了人類玩家技巧，並在提示詞中施加「生死局」的極限淘汰壓力，成功激發 AI 的冒險精神，讓整體通關率飆升至 <strong>60%</strong>。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_450.jpg" /></p><h2>博弈巔峰：逆境翻盤與精算 55 萬分</h2><p>重生後的「大肥魚」展現出驚人的靈活策略：懂得主動拆解低等級皇家同花順改打高等級順子，面對削弱倍率的 Boss 時故意打出弱牌搭配「鬥牛士」刷錢，更在絕境中刷出「骷髏先生」鎖血強行晉級。在關鍵的終極對決中，AI 精確計算「照片」牌與「模具」的倍率得失，並在第 24 關果斷賣掉鋪墊已久的「黃金小丑」化解手牌無效的 Debuff，最終以一手同花轟出創紀錄的 <strong>55 萬分</strong>完美通關。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202504/file-cache/owRj-dBZscA_645.jpg" /></p><h2>從遊戲沙盒看 AI Agent 的現實潛力</h2><p>作者總結指出，大模型平時習慣面對有標準答案的任務，容易思維僵化。透過 DSH 清理上下文雜訊並注入適當策略指引，能有效激發模型權衡輕重緩急的推理能力。遊戲正是檢驗 <strong>AI Agent</strong> 處理複雜不確定性的絕佳沙盒，能在此類博弈中靈活應對的模型，未來在現實生活中的複雜任務也必然擁有巨大潛力。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=owRj-dBZscA">https://www.youtube.com/watch?v=owRj-dBZscA</a></p><p>AI 大战生死牌桌！到底是赌狗还是赌神？！</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/owRj-dBZscA/hqdefault.jpg"/>
+      <pubDate>2026-12-04T11:46:56.000Z</pubDate>
+    </item><item>
       <title><![CDATA[鸿蒙AI手机全新体验？华为星芒阔直板OSTA O1 Pro 深度评测！]]></title>
       <link>https://www.youtube.com/watch?v=NyA821BFsdU</link>
       <itunes:title><![CDATA[鸿蒙AI手机全新体验？华为星芒阔直板OSTA O1 Pro 深度评测！]]></itunes:title>
